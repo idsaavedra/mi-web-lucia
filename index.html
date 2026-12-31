@@ -1,0 +1,447 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#170d16">
+    <meta name="description" content="Un regalo especial para Lucía. Feliz 2027 ❤️">
+    <title>Para Lucía ❤️</title>
+
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <div class="background-glow"></div>
+
+    <!-- PORTADA Y CUENTA ATRÁS -->
+    <main id="locked" class="locked-screen">
+        <div class="intro">
+
+            <span class="eyebrow">UN NUEVO AÑO, UNA NUEVA HISTORIA</span>
+
+            <h1>Para <span>Lucía</span> ❤️</h1>
+
+            <p class="intro-text">
+                Hay regalos que no se envuelven.
+                Se sienten, se recuerdan y se llevan siempre en el corazón.
+            </p>
+
+            <div class="countdown-container">
+                <p class="countdown-title">
+                    Nuestro pequeño regalo comienza en...
+                </p>
+
+                <div id="countdown" class="countdown">
+
+                    <div class="time-box">
+                        <span id="days">00</span>
+                        <small>DÍAS</small>
+                    </div>
+
+                    <div class="time-box">
+                        <span id="hours">00</span>
+                        <small>HORAS</small>
+                    </div>
+
+                    <div class="time-box">
+                        <span id="minutes">00</span>
+                        <small>MINUTOS</small>
+                    </div>
+
+                    <div class="time-box">
+                        <span id="seconds">00</span>
+                        <small>SEGUNDOS</small>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="gift-wrapper">
+                <div id="giftBox" class="gift-box">
+                    <div class="gift-lid"></div>
+                    <div class="gift-bow"></div>
+
+                    <div class="gift-body">
+                        <div class="gift-ribbon"></div>
+                    </div>
+                </div>
+            </div>
+
+            <p id="giftMessage" class="gift-message">
+                Un regalo hecho especialmente para ti...
+            </p>
+
+        </div>
+    </main>
+
+
+    <!-- CONTENIDO DEL REGALO -->
+    <div id="present" class="present hidden">
+
+        <!-- PORTADA DEL REGALO -->
+        <header class="hero">
+
+            <span class="eyebrow">01 · 01 · 2027</span>
+
+            <h1>Feliz 2027, <span>mi Lucía</span> ❤️</h1>
+
+            <p>
+                Un año más para seguir creando recuerdos,
+                cumplir sueños y vivir mil aventuras juntos.
+            </p>
+
+            <div class="hero-heart">♥</div>
+
+        </header>
+
+
+        <!-- CARTA DE BIENVENIDA -->
+        <section class="section letter-section">
+
+            <div class="section-heading">
+                <span class="section-number">01</span>
+                <h2>Antes de empezar...</h2>
+                <p>Quiero que sepas una cosa.</p>
+            </div>
+
+            <article class="letter-card">
+
+                <div class="letter-decoration">♡</div>
+
+                <p>
+                    No sé qué nos traerá este nuevo año, pero sí sé
+                    que quiero seguir compartiendo contigo cada momento.
+                    Los días buenos, los días difíciles, las risas,
+                    las tonterías y todas esas pequeñas cosas que hacen
+                    que lo nuestro sea especial.
+                </p>
+
+                <p>
+                    Ojalá este 2027 esté lleno de experiencias que algún día
+                    recordemos con una sonrisa. Porque, al final,
+                    los mejores planes son los que vivimos juntos.
+                </p>
+
+                <p class="signature">
+                    Con todo mi cariño,
+                    <br>
+                    Iván ❤️
+                </p>
+
+            </article>
+
+        </section>
+
+
+        <!-- GALERÍA DE RECUERDOS -->
+        <section class="section memories-section">
+
+            <div class="section-heading">
+                <span class="section-number">02</span>
+                <h2>Nuestros recuerdos</h2>
+                <p>Pequeños momentos que significan muchísimo.</p>
+            </div>
+
+            <div class="gallery">
+
+                <article class="memory-card featured">
+                    <img src="fotos/fto1.jpg" alt="Nuestro recuerdo 1" loading="lazy" decoding="async">
+                    <div class="memory-caption">Una sonrisa para recordar ❤️</div>
+                </article>
+
+                <article class="memory-card">
+                    <img src="fotos/fto2.jpg" alt="Nuestro recuerdo 2" loading="lazy" decoding="async">
+                    <div class="memory-caption">De esos días que no se olvidan</div>
+                </article>
+
+                <article class="memory-card">
+                    <img src="fotos/fto3.jpg" alt="Nuestro recuerdo 3" loading="lazy" decoding="async">
+                    <div class="memory-caption">Tú y yo</div>
+                </article>
+
+                <article class="memory-card">
+                    <img src="fotos/fto4.jpg" alt="Nuestro recuerdo 4" loading="lazy" decoding="async">
+                    <div class="memory-caption">Donde sea, pero contigo</div>
+                </article>
+
+                <article class="memory-card">
+                    <img src="fotos/fto5.jpg" alt="Nuestro recuerdo 5" loading="lazy" decoding="async">
+                    <div class="memory-caption">Día de locuras</div>
+                </article>
+
+                <article class="memory-card">
+                    <img src="fotos/fto6.jpg" alt="Nuestro recuerdo 6" loading="lazy" decoding="async">
+                    <div class="memory-caption">Momentos nuestros</div>
+                </article>
+
+                <article class="memory-card">
+                    <img src="fotos/fto7.jpg" alt="Nuestro recuerdo 7" loading="lazy" decoding="async">
+                    <div class="memory-caption">Qué bonito fue aquello</div>
+                </article>
+
+                <article class="memory-card">
+                    <img src="fotos/fto8.jpg" alt="Nuestro recuerdo 8" loading="lazy" decoding="async">
+                    <div class="memory-caption">Contigo todo es mejor</div>
+                </article>
+
+                <article class="memory-card">
+                    <img src="fotos/fto9.jpg" alt="Nuestro recuerdo 9" loading="lazy" decoding="async">
+                    <div class="memory-caption">Un día especial</div>
+                </article>
+
+                <article class="memory-card">
+                    <img src="fotos/fto10.jpg" alt="Nuestro recuerdo 10" loading="lazy" decoding="async">
+                    <div class="memory-caption">De nuestros favoritos</div>
+                </article>
+
+                <article class="memory-card">
+                    <img src="fotos/fto11.jpg" alt="Nuestro recuerdo 11" loading="lazy" decoding="async">
+                    <div class="memory-caption">Siempre juntos</div>
+                </article>
+
+                <article class="memory-card">
+                    <img src="fotos/fto12.jpg" alt="Nuestro recuerdo 12" loading="lazy" decoding="async">
+                    <div class="memory-caption">Un día para repetir</div>
+                </article>
+
+                <article class="memory-card">
+                    <img src="fotos/fto13.jpg" alt="Nuestro recuerdo 13" loading="lazy" decoding="async">
+                    <div class="memory-caption">Tantos momentos...</div>
+                </article>
+
+                <article class="memory-card">
+                    <img src="fotos/fto14.jpg" alt="Nuestro recuerdo 14" loading="lazy" decoding="async">
+                    <div class="memory-caption">Mi loquilla favorita</div>
+                </article>
+
+                <article class="memory-card">
+                    <img src="fotos/fto23.png" alt="Nuestro recuerdo 15" loading="lazy" decoding="async">
+                    <div class="memory-caption">Una aventura contigo</div>
+                </article>
+
+                <article class="memory-card">
+                    <img src="fotos/fto16.jpg" alt="Nuestro recuerdo 16" loading="lazy" decoding="async">
+                    <div class="memory-caption">De esos momentos mágicos</div>
+                </article>
+
+                <article class="memory-card">
+                    <img src="fotos/fto17.jpg" alt="Nuestro recuerdo 17" loading="lazy" decoding="async">
+                    <div class="memory-caption">Qué suerte tenerte</div>
+                </article>
+
+                <article class="memory-card">
+                    <img src="fotos/fto18.jpg" alt="Nuestro recuerdo 18" loading="lazy" decoding="async">
+                    <div class="memory-caption">Otro capítulo de nosotros</div>
+                </article>
+
+                <article class="memory-card">
+                    <img src="fotos/fto19.jpg" alt="Nuestro recuerdo 19" loading="lazy" decoding="async">
+                    <div class="memory-caption">Y los que quedan...</div>
+                </article>
+
+                <article class="memory-card">
+                    <img src="fotos/fto20.jpg" alt="Nuestro recuerdo 20" loading="lazy" decoding="async">
+                    <div class="memory-caption">Siempre habrá más fotos</div>
+                </article>
+
+                <article class="memory-card">
+                    <img src="fotos/fto21.jpg" alt="Nuestro recuerdo 21" loading="lazy" decoding="async">
+                    <div class="memory-caption">Un recuerdo para siempre</div>
+                </article>
+
+                <article class="memory-card">
+                    <img src="fotos/fto22.jpg" alt="Nuestro recuerdo 22" loading="lazy" decoding="async">
+                    <div class="memory-caption">Con tus detalles</div>
+                </article>
+
+                <article class="memory-card">
+                    <img src="fotos/fto15.jpg" alt="Nuestro recuerdo 23" loading="lazy" decoding="async">
+                    <div class="memory-caption">Y esto no ha hecho más que empezar ❤️</div>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- PLANES Y SUEÑOS FUTUROS -->
+        <section class="section future-section">
+
+            <div class="section-heading">
+                <span class="section-number">03</span>
+                <h2>Lo que nos espera</h2>
+                <p>Hay aventuras que todavía tenemos pendientes...</p>
+            </div>
+
+            <div class="future-carousel">
+
+                <button
+                    class="carousel-arrow prev"
+                    id="prevSlide"
+                    type="button"
+                    aria-label="Anterior">
+                    &#10094;
+                </button>
+
+                <div class="future-track-container">
+
+                    <div class="future-track" id="futureTrack">
+
+                        <article class="future-card">
+                            <img src="fotos/jerez.jpg" alt="Viaje a Jerez" loading="lazy" decoding="async">
+
+                            <div class="future-overlay">
+                                <span>PRÓXIMA AVENTURA</span>
+                                <h3>Jerez 🏍️</h3>
+                                <p>
+                                    Un fin de semana de motos,
+                                    emoción y recuerdos juntos.
+                                </p>
+                            </div>
+                        </article>
+
+                        <article class="future-card">
+                            <img src="fotos/lola.jpg" alt="Concierto de Lola Índigo" loading="lazy" decoding="async">
+
+                            <div class="future-overlay">
+                                <span>UN PLAN PENDIENTE</span>
+                                <h3>Lola Índigo 🎤</h3>
+                                <p>
+                                    Disfrutar de la música y cantar
+                                    hasta quedarnos sin voz.
+                                </p>
+                            </div>
+                        </article>
+
+                        <article class="future-card">
+                            <img src="fotos/cazorla.jpg" alt="Nuestra escapada" loading="lazy" decoding="async">
+
+                            <div class="future-overlay">
+                                <span>POR DESCUBRIR</span>
+                                <h3>Una escapada 🌅</h3>
+                                <p>
+                                    Perdernos por algún lugar bonito
+                                    y disfrutar de nosotros.
+                                </p>
+                            </div>
+                        </article>
+
+                        <article class="future-card">
+                            <img src="fotos/lugares.jpg" alt="Nuevas aventuras" loading="lazy" decoding="async">
+
+                            <div class="future-overlay">
+                                <span>Y MUCHAS MÁS</span>
+                                <h3>Nuevas aventuras ✨</h3>
+                                <p>
+                                    Porque todavía nos quedan
+                                    muchísimas cosas por vivir.
+                                </p>
+                            </div>
+                        </article>
+
+                    </div>
+
+                </div>
+
+                <button
+                    class="carousel-arrow next"
+                    id="nextSlide"
+                    type="button"
+                    aria-label="Siguiente">
+                    &#10095;
+                </button>
+
+            </div>
+
+            <div class="carousel-dots" id="carouselDots"></div>
+
+        </section>
+
+
+        <!-- CARTA FINAL -->
+        <section class="section final-section">
+
+            <div class="final-card">
+
+                <div class="final-stars">✦ ✧ ✦</div>
+
+                <h2>Mi Terremoto</h2>
+
+                <p>
+                    Que este año nos regale miles de motivos para sonreír,
+                    muchos lugares que descubrir y momentos que guardar.
+                </p>
+
+                <p>
+                    Y que, pase lo que pase, nunca nos falten las ganas
+                    de seguir escribiendo nuestra historia.
+                </p>
+
+                <p>GRACIAS POR TODO</p>
+
+                <div class="final-heart">♥</div>
+
+                <h3>Feliz 2027, mi Lucía.</h3>
+
+                <span class="final-signature">Te quiero ❤️</span>
+
+            </div>
+
+        </section>
+
+
+        <!-- PIE DE PÁGINA -->
+        <footer>
+            Hecho con muchísimo cariño, para ti.
+            <span>♥</span>
+        </footer>
+
+    </div>
+
+
+    <!-- VISOR DE FOTOGRAFÍAS -->
+    <div id="lightbox" class="lightbox">
+
+        <button
+            id="closeLightbox"
+            class="close-lightbox"
+            type="button"
+            aria-label="Cerrar">
+            &times;
+        </button>
+
+        <button
+            id="lightboxPrev"
+            class="lightbox-arrow lightbox-prev"
+            type="button"
+            aria-label="Foto anterior">
+            &#10094;
+        </button>
+
+        <img id="lightboxImage" src="" alt="Fotografía ampliada">
+
+        <button
+            id="lightboxNext"
+            class="lightbox-arrow lightbox-next"
+            type="button"
+            aria-label="Foto siguiente">
+            &#10095;
+        </button>
+
+    </div>
+
+
+    <!-- MÚSICA DE FONDO -->
+    <!-- Se reproduce desde JavaScript cuando se abre el regalo -->
+    <audio
+        id="backgroundMusic"
+        src="musica/musica.mp3"
+        preload="auto"
+        loop>
+    </audio>
+
+</body>
+</html>
